@@ -47,7 +47,7 @@ Review GitHub project setup, assign tickets, review UI design, confirm defense p
 - Confirmed TA1 defense deliverables and split responsibilities
 
 ### Decisions Made
-- Ticket #1 (initial model): assigned to Vadym Taraniuk
+- Ticket #1 (initial model): assigned to Vadym Taraniuk and Tumas Skubutis
 - Ticket #2 (HW1 report): assigned to Tumas Skubutis
 - Ticket #3 (frontend): assigned to Harsh Yadav
 - GitHub Wiki to be used as the project report platform
