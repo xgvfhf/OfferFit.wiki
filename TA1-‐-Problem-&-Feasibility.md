@@ -2,7 +2,7 @@ TA1 - Problem & Feasibility
 Defense: 2026-05-14
 Repo: https://github.com/xgvfhf/OfferFit
 
-1. Business & Industry Description
+## 1. Business & Industry Description
 
 OfferFit operates in the HR technology sector, specifically the recruitment and job matching market. The global ATS market is growing from $2.7 billion (2022) to an estimated $4.1 billion by 2030.
 
@@ -13,7 +13,7 @@ Jobscan | ATS resume scanner | Requires resume upload, subscription-based
 Resume Worded | AI resume feedback | No real-time job URL matching 
 LinkedIn | Job recommendations | Black box scoring, no transparency 
 
-#2. Three Major Challenges
+## 2. Three Major Challenges
 
 | Market disruption | AI-powered hiring tools are replacing traditional keyword-based ATS, shifting candidate expectations
 | Technological change | Rapid evolution of LLMs and embedding models means the baseline can quickly become outdated
@@ -51,7 +51,7 @@ Label distribution:
 | Potential Fit (40-70) | 1,716 | 27% |
 | Good Fit (> 70) | 1,692 | 27% |
 
-6. Feasibility Analysis
+## 6. Feasibility Analysis
 
 - Pre-trained model exists: 0xnbk/nbk-ats-semantic-v1-en, fine-tuned on this exact dataset
 - Baseline metrics: RMSE < 8.0 / R2 > 0.85 / Pearson > 0.9
